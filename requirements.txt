@@ -1,0 +1,5 @@
+telebot
+flask
+psutil
+requests
+zipfile
